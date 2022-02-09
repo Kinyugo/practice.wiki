@@ -4,7 +4,7 @@
 
 Welcome to my wiki 🤗 🤗 
 
-Here you will find things that am learning mostly on Deep Learning 🚀  
+Here you will find things that am learning. Mostly on Deep Learning 🚀  
 
 ## What I have been learning
 
